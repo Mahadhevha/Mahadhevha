@@ -3,6 +3,7 @@
   
 # Hi there my name is Mahadhevha👋
 
+### Check out my website here: [Mahadhevha](https://mahadhevha.github.io/mahadhevha)
 
 Please consider supporting me to fund my projects:  
 <a href="https://buymeacoffee.com/mahadhevha" target="_blank">
@@ -10,37 +11,35 @@ Please consider supporting me to fund my projects:
 </a>
 
 ## About Me:
+</div>
 
-- I’m currently working on contributing to my startup [Temavrix](https://github.com/Temavrix).
-- My hobbies are watching F1, listening to Music, watching Anime, reading Manga or Manhwa and Drawing.
-- Contact me at :  **m.mahadhevh@gmail.com**
+* I’m currently working on personal projects and by contributing to my startup [Temavrix](https://github.com/Temavrix).
+* My Hobbies are Watching F1, listening to Music, watching Anime, reading Books, Mangas or Manhwas and Drawing.
+* Contact me at :  **m.mahadhevh@gmail.com**
 
-Note: I do not have many repositories here because I contribute mainly to [Temavrix](https://github.com/Temavrix) so check out all my work there:  
+<div align="center">
+
+Note: I do not have many repositories here because I contribute mainly to [Temavrix](https://github.com/Temavrix) so check out all my work there.  
+
 
 ## My Notable Repositories:
 Please 'star' these Repos it would mean a lot to me :-)
-| Preview                                          | Description                                                                                                                         |
-|----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-|<img width="180" src="https://github.com/user-attachments/assets/3c45c65d-68f7-47a2-9a04-44d0dd3cbbab"> | [Jarvis](https://github.com/Temavrix/JARVIS) : AI chatbot built with a Feed Forward Neural Network for intelligent conversational responses and allow customized behavior for their own use case.|
-|<img width="120" alt="Untitled design" src="https://github.com/user-attachments/assets/31b663c2-3cb9-4c9c-8147-0abec530f190" /> | [NexaView](https://github.com/Temavrix/NexaView) : A web-based dashboard built to provide real-time weather forecasts, global news, task management and personalized tools using Redis-powered caching|
-|<img width="120" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/cfddea1a-9ac1-4f9e-a180-0d0453cc4e1c" /> | [Patchflow](https://github.com/Temavrix/PatchFlow) : An issue tracking and developer productivity platform with AI-powered integrations. For streamlining workflows, tracking GitHub issues, organizing project tasks, and enabling team collaboration for faster and more efficient software development.
-|<img height="105" alt="Optiscan" src="https://github.com/user-attachments/assets/7ce16189-6957-4a43-88f5-f0a17998aff2" /> | [OptiScan](https://github.com/Temavrix/OptiScan) : A WiFi optimization and heatmap visualization tool to record RSSI from different rooms and generates a live signal heatmap to recommend an optimal modem/router placement.
-|<img width="120" alt="formulaone" src="https://github.com/user-attachments/assets/1627d808-0ccd-4c4f-a2b4-5653b3abcac8" /> | [F1Immersed](https://github.com/Mahadhevha/F1Immersed) : A web application that visualizes F1 telemetry. Providing interactive insights into drivers performance such lap times, speed analysis and track performance analysis in the 2026 season.|
+| Project Descriptions: |
+----------------------------------------------------------------------------------------|
+| [Patchflow](https://github.com/Temavrix/PatchFlow) : An issue tracking and developer productivity platform with AI-powered integrations. For streamlining workflows, tracking GitHub issues, organizing project tasks and enabling team collaboration for faster and more efficient software development.
+| [OptiScan](https://github.com/Temavrix/OptiScan) : A WiFi optimization and heatmap visualization tool to record RSSI from different rooms and generates a live signal heatmap to recommend an optimal modem/router placement.
+| [MailsBox](https://github.com/Temavrix/MailsBox) : An AI-powered email management platform that leverages machine learning-based email prioritization to identify important messages, reduce inbox clutter and streamline email management.
 
 
 
-
-
-
-------
-## My Activity:
+## My Activity Here:
 
 <p align="center">
   <img width="48%" src="https://readme-stats-fabio-vicente.vercel.app/api?username=mahadhevha&count_private=true&show_icons=true&theme=dracula" />
   <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/streak?username=mahadhevha&theme=dracula" />
 </p>
 
-------
+
 
 ## Contact Me:
 <p align="center">
@@ -58,5 +57,4 @@ Please 'star' these Repos it would mean a lot to me :-)
 </a> &nbsp;&nbsp;
 </p>
 
------
 </div>
